@@ -1,0 +1,16 @@
+{
+  "name": "factory-traffic-interlock",
+  "private": true,
+  "packageManager": "pnpm@11.25.0",
+  "engines": { "node": ">=20.19.0" },
+  "scripts": {
+    "dev": "pnpm --parallel --filter @factory-traffic/web --filter @factory-traffic/api dev",
+    "build": "pnpm --recursive --if-present build",
+    "test": "pnpm --recursive --if-present test",
+    "typecheck": "pnpm --recursive --if-present typecheck",
+    "db:generate": "pnpm --filter @factory-traffic/database db:generate",
+    "db:migrate": "pnpm --filter @factory-traffic/database db:migrate",
+    "db:status": "pnpm --filter @factory-traffic/database db:status"
+  },
+  "devDependencies": { "typescript": "5.9.3", "vitest": "3.2.4", "@types/node": "22.19.1" }
+}
